@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoZone Brasil | Dashboards</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#111;font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding:25px 20px 42px}
+.container{max-width:1120px;margin:auto}
+header{border-bottom:3px solid #111;padding-bottom:14px;text-align:center}
+h1{font-size:26px;line-height:1.2;margin:0;font-weight:800}
+.subtitle{margin-top:5px;color:#555}
+.week{margin-top:10px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.card{border:1px solid #dedede;border-radius:6px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.card h2{font-size:13px;text-transform:uppercase;font-weight:800;margin:0 0 4px;padding-bottom:6px;border-bottom:1.5px solid #111}
+.card .desc{color:#555;font-size:12px;margin:8px 0 0}
+.val{font-size:28px;font-weight:800;line-height:1.1;margin:14px 0 2px}
+.val-label{color:#555;font-size:12px;margin:0}
+ul{padding-left:18px;margin:14px 0 0}
+li+li{margin-top:6px}
+.btn{margin-top:auto;padding-top:18px}
+.btn a{display:block;text-align:center;background:#111;color:#fff;border:1px solid #111;border-radius:4px;padding:10px 12px;font-size:13px;font-weight:700;text-decoration:none}
+.btn a:hover{background:#333}
+a:focus-visible{outline:2px solid #555;outline-offset:3px}
+footer{margin-top:26px;padding-top:10px;border-top:1px solid #ddd;color:#555;font-size:12px;text-align:center}
+@media(max-width:800px){.cards{grid-template-columns:1fr}body{padding:17px 12px}.val{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<h1>AutoZone Brasil | Dashboards</h1>
+<p class="subtitle">Resumo da semana dos três painéis</p>
+<p class="week">Período 4 · WK16 · 13 a 19/12/2026</p>
+</header>
+
+<div class="cards">
+<section class="card">
+<h2>Concorrentes</h2>
+<p class="desc">Instagram e sites dos 8 concorrentes de autopeças</p>
+<p class="val">318.823</p>
+<p class="val-label">seguidores somados, +1.110 na semana</p>
+<ul>
+<li>25 posts no Instagram na semana</li>
+<li>DPaschoal: maior crescimento, +753 seguidores e 5 posts, com 12% no Pix</li>
+<li>Sama: 15 posts voltados a lojistas</li>
+<li>Josecar, Hipervarejo e Canal da Peça sem post na semana</li>
+<li>Sites com ofertas de férias e Natal</li>
+</ul>
+<div class="btn"><a href="https://azo-br.github.io/analise-concorrentes/">Acessar dash</a></div>
+</section>
+
+<section class="card">
+<h2>Avaliações Google Maps</h2>
+<p class="desc">Avaliações das lojas e jornada do cliente</p>
+<p class="val">4,02</p>
+<p class="val-label">nota média em 461 avaliações, 21,7% com nota 1 ou 2</p>
+<ul>
+<li>Telefone e WhatsApp: 87% de notas baixas entre quem cita</li>
+<li>Pagamento e caixa: 79% de notas baixas</li>
+<li>Fila e espera: 64% de notas baixas</li>
+<li>Nenhuma avaliação respondida na semana</li>
+</ul>
+<div class="btn"><a href="https://azo-br.github.io/avaliacoes-google-maps/">Acessar dash</a></div>
+</section>
+
+<section class="card">
+<h2>Redes Sociais</h2>
+<p class="desc">Instagram da AutoZone Brasil</p>
+<p class="val">337.549</p>
+<p class="val-label">seguidores, +2.490 na semana</p>
+<ul>
+<li>780.914 visualizações, cerca de metade paga</li>
+<li>Alcance de 459.631 pessoas</li>
+<li>Engajamento de 1,39%, em queda com o alcance pago</li>
+<li>Temperatura Frio, Morno e Quente em cada conteúdo</li>
+</ul>
+<div class="btn"><a href="https://azo-br.github.io/social-media/">Acessar dash</a></div>
+</section>
+</div>
+
+<footer>AutoZone Brasil · Fiscal Year 2027</footer>
+</div>
+</body>
+</html>
